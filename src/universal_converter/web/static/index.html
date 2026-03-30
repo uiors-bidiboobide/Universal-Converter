@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Universal Converter</title>
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Universal Converter</h1>
+    <p class="muted">本地上传、按目标格式转换（依赖本机已安装的 ffmpeg / Pandoc / Calibre）。默认仅监听 127.0.0.1。</p>
+
+    <section class="card">
+      <h2>后端状态</h2>
+      <pre id="backends" class="box">加载中…</pre>
+    </section>
+
+    <section class="card">
+      <h2>转换</h2>
+      <form id="form">
+        <label>文件 <input type="file" name="file" required /></label>
+        <label>目标格式（如 mp3、epub、mobi）
+          <input type="text" name="target_format" placeholder="mp3" required />
+        </label>
+        <label>源格式（可选，无扩展名时填写）
+          <input type="text" name="source_format" placeholder="flac" />
+        </label>
+        <label class="inline"><input type="checkbox" name="magic_check" /> 校验魔数（需 pip install filetype）</label>
+        <button type="submit">转换并下载</button>
+      </form>
+      <p id="err" class="err" hidden></p>
+    </section>
+  </main>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

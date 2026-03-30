@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+  background: #0f1419;
+  color: #e6edf3;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 1.5rem; margin: 0 0 0.5rem; }
+.muted { color: #8b949e; margin: 0% 0 1.25rem; }
+.card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+  margin-bottom: 1rem;
+}
+.card h2 { font-size: 1.05rem; margin: 0 0 0.75rem; }
+.box {
+  margin: 0;
+  padding: 0.75rem;
+  background: #0d1117;
+  border-radius: 6px;
+  overflow: auto;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+form label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+form input[type="text"],
+form input[type="file"] {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.45rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #e6edf3;
+}
+label.inline { display: flex; align-items: center; gap: 0.5rem; }
+button {
+  margin-top: 0.5rem;
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #238636;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #2ea043; }
+.err {
+  margin-top: 0.75rem;
+  color: #ff7b72;
+  font-size: 0.9rem;
+}
